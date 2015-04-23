@@ -108,4 +108,4 @@ public class UserCoercionTest {
     }
 }
 ```
-and many, many more. See the [Full Guide](Full-Guide.md).
+and many, many more. See the [Full Guide](Full-Guide).
