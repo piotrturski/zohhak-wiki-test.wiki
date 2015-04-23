@@ -101,7 +101,7 @@ public void notNullTest(String notNull) {
 ```
 ### Custom types
 Zohhak always tries to coerce provided string to desired type (parameter's type). Coercions are used to achieve it. Coercion is a method that converts one object of one type to an object of another type. For convenience coercions may be grouped in coercer (pojo). By default Zohhak uses [DefaultCoercer](https://github.com/piotrturski/zohhak/blob/master/src/main/java/com/googlecode/zohhak/api/DefaultCoercer.java) that provides out-of-the-box coercions. If you want to use other types you have to provide additional coercions. To add support for user type `Money`, all you need is:
-```
+```java
 public Money whateverName(String input) {
     return new Money(new BigDecimal(input));
 }
