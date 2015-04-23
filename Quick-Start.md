@@ -29,24 +29,24 @@ public class CoercingTest {
     public void should_coerce_primitives(char c, byte b, short s, int i, 
                                          float f, double d, long l, boolean bool) {
         // works also with wrappers
-	assertThat(c).isEqualTo('c');
-	assertThat(b).isEqualTo((byte)10);
-	assertThat(s).isEqualTo((short)-13);
-	assertThat(i).isEqualTo(15);
-	assertThat(f).isEqualTo(1.5f, offset(0.0001f));
+        assertThat(c).isEqualTo('c');
+        assertThat(b).isEqualTo((byte)10);
+        assertThat(s).isEqualTo((short)-13);
+        assertThat(i).isEqualTo(15);
+        assertThat(f).isEqualTo(1.5f, offset(0.0001f));
         assertThat(d).isEqualTo(2.3, offset(0.0001));
-	assertThat(l).isEqualTo(7);
-	assertThat(bool).isTrue();
+        assertThat(l).isEqualTo(7);
+        assertThat(bool).isTrue();
     }
 
     @TestWith("ONE_OF_ENUM_VALUES")
     public void should_coerce_enum(SampleEnum param) {
-	assertThat(param).isEqualTo(SampleEnum.ONE_OF_ENUM_VALUES);		
+        assertThat(param).isEqualTo(SampleEnum.ONE_OF_ENUM_VALUES);		
     }
 
     @TestWith("null")
     public void should_coerce_null(WhateverType whateverType) {
-	assertThat(whateverType).isNull();
+        assertThat(whateverType).isNull();
     }
 
     @TestWith(" john doe , ' john doe ' ")
@@ -97,14 +97,14 @@ public class UserCoercionTest {
     public void should_coerce_hex_and_decimal(int hex, int decimal) {
 		
         assertThat(hex).isEqualTo(255);
-	assertThat(decimal).isEqualTo(19);
+        assertThat(decimal).isEqualTo(19);
     }
 
     @Coercion
     public int toIntFromHex(String hexInt) {
     	assertThat(hexInt).startsWith("0x");
-	String plainHex = hexInt.substring(2);
-	return Integer.parseInt(plainHex, 16);
+        String plainHex = hexInt.substring(2);
+        return Integer.parseInt(plainHex, 16);
     }
 }
 ```
