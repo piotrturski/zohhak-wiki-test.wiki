@@ -136,7 +136,7 @@ public int toIntFromHex(String hexInt) {
 ```
 pff, easy. but where to place that code?
 
-## Registering coercions
+#### Registering coercions
 To make zohhak uses your coercions, you have to register them. It can be done in a few ways (depending on how often you plan to use this particular coercion). The quickest way is to place coercion inside a test class and mark it as `@Coercion`
 
 ```java
